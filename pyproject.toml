@@ -1,6 +1,6 @@
 [project]
 name = "longwhisper"
-version = "0.1.0"
+version = "0.1.1"
 description = "Transcribe audio of any length with the OpenAI Whisper API"
 authors = [{ name = "Leo Antunes" }]
 readme = "README.md"

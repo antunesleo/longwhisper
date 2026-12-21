@@ -1,5 +1,14 @@
 # LongWhisper
 
+```text
+    __                     _       ____    _
+   / /   ____  ____  ____ | |     / / /_  (_)________  ___  _____
+  / /   / __ \/ __ \/ __ `/ | /| / / __ \/ / ___/ __ \/ _ \/ ___/
+ / /___/ /_/ / / / / /_/ /| |/ |/ / / / / (__  ) /_/ /  __/ /
+/_____/\____/_/ /_/\__, / |__/|__/_/ /_/_/____/ .___/\___/_/
+                  /____/                     /_/
+```
+
 Turn audio of any length into text, with [OpenAI's Whisper](https://platform.openai.com/docs/guides/speech-to-text).
 Works on Windows, macOS and Linux.
 
@@ -184,6 +193,14 @@ uv run pre-commit run --all-files    # ruff and ty, without committing
 ```
 
 If ruff fixes something while you commit, the commit stops. Run `git add` on the changes and commit again.
+
+To release a new version to PyPI, commit the new version number first. `make publish` builds it and asks for your PyPI token:
+
+```sh
+uv version --bump patch
+git commit -am "release $(uv version --short)"
+make publish
+```
 
 ## License
 
